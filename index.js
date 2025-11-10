@@ -145,11 +145,11 @@ async function run() {
     });
 
     //
-    app.get("/bids", async (req, res) => {
-      const query = {};
-      if (query.email) {
-        query.buyer_email = email;
-      }
+    // app.get("/bids", async (req, res) => {
+    //   const query = {};
+    //   if (query.email) {
+    //     query.buyer_email = email;
+    //   }
 
       const cursor = bidsCollection.find(query);
       const result = await cursor.toArray();
